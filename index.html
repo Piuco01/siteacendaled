@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Painel de LED — Acendaled</title>
+    <meta name="description" content="Anuncie sua marca no Painel de LED de alta definição da Acendaled em Tubarão - SC. Confira nossos planos mensais.">
+
+    <!-- Fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        jm: {
+                            bg: '#0c0b09',
+                            card: '#161410',
+                            cyan: '#f59e0b',
+                            teal: '#ea580c',
+                            navy: '#12100d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0c0b09;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glow-cyan {
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, transparent 70%);
+        }
+
+        .glow-teal {
+            background: radial-gradient(circle, rgba(234, 88, 12, 0.22) 0%, transparent 70%);
+        }
+
+        .card-plan {
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-plan:hover {
+            transform: translateY(-6px);
+        }
+    </style>
+</head>
+<body class="bg-jm-bg text-white antialiased">
+
+    <!-- CABEÇALHO -->
+    <header class="sticky top-0 z-50 bg-jm-bg/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3 focus:outline-none group" aria-label="Acendaled">
+                <!-- Logo SVG exclusiva da Acendaled (matriz de pixels de LED acendendo) -->
+                <svg class="w-10 h-10 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="10" fill="#161410" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+                    <!-- Grade 3x3 de LEDs -->
+                    <rect x="8" y="8" width="6" height="6" rx="1.5" fill="#fb923c" fill-opacity="0.45"/>
+                    <rect x="17" y="8" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                    <rect x="26" y="8" width="6" height="6" rx="1.5" fill="#fb923c" fill-opacity="0.45"/>
+                    <rect x="8" y="17" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                    <rect x="17" y="17" width="6" height="6" rx="1.5" fill="#fef08a"/>
+                    <rect x="26" y="17" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                    <rect x="8" y="26" width="6" height="6" rx="1.5" fill="#ea580c" fill-opacity="0.7"/>
+                    <rect x="17" y="26" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                    <rect x="26" y="26" width="6" height="6" rx="1.5" fill="#ea580c" fill-opacity="0.7"/>
+                </svg>
+                <span class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+                    Acenda<span class="text-jm-cyan">led</span>
+                </span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-300">
+                <a href="#vantagens" class="hover:text-jm-cyan transition-colors">Vantagens</a>
+                <a href="#planos" class="hover:text-jm-cyan transition-colors">Planos</a>
+                <a href="#como-funciona" class="hover:text-jm-cyan transition-colors">Como Funciona</a>
+            </nav>
+
+            <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Gostaria%20de%20anunciar%20no%20Painel%20de%20LED."
+               target="_blank" rel="noopener noreferrer"
+               class="px-5 py-2.5 rounded-full bg-jm-cyan text-jm-bg font-bold text-sm hover:brightness-110 transition-all shadow-lg shadow-jm-cyan/20">
+                Falar no WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO -->
+        <section id="inicio" class="relative py-20 sm:py-28 overflow-hidden">
+            <div class="absolute -top-24 -left-24 w-[480px] h-[480px] rounded-full glow-cyan blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-0 right-0 w-[520px] h-[520px] rounded-full glow-teal blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-jm-cyan/10 text-jm-cyan text-xs font-bold uppercase tracking-widest mb-6">
+                    Mídia Exterior em Alta Definição
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Coloque sua marca em <span class="text-jm-cyan">destaque</span> no nosso Painel de LED
+                </h1>
+                <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed mb-10">
+                    Alto impacto visual, brilho intenso dia e noite e planos mensais flexíveis para aumentar a visibilidade do seu negócio.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#planos"
+                       class="w-full sm:w-auto px-8 py-4 rounded-full bg-jm-cyan text-jm-bg font-bold text-base hover:brightness-110 transition-all shadow-lg shadow-jm-cyan/25">
+                        Ver Planos Mensais
+                    </a>
+                    <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Quero%20saber%20a%20localiza%C3%A7%C3%A3o%20e%20disponibilidade%20do%20Painel%20de%20LED."
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 text-white font-semibold text-base hover:bg-white/15 transition-all">
+                        Consultar Disponibilidade
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. VANTAGENS -->
+        <section id="vantagens" class="py-16 border-t border-white/5 bg-jm-card/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-jm-cyan/15 text-jm-cyan flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Alta Visibilidade</h3>
+                        <p class="text-sm text-gray-400">Cores vibrantes e alto brilho que chamam a atenção de quem passa, de dia ou de noite.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-jm-cyan/15 text-jm-cyan flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Exibição Contínua</h3>
+                        <p class="text-sm text-gray-400">Sua arte ou vídeo em rotação constante com inserções de 10s a 20s conforme o plano.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-jm-cyan/15 text-jm-cyan flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Custo-Benefício</h3>
+                        <p class="text-sm text-gray-400">Planos mensais acessíveis a partir de R$ 200/mês para empresas de todos os tamanhos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.5 LOCALIZAÇÃO ESTRATÉGICA -->
+        <section id="localizacao" class="py-16 border-t border-white/5">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="p-6 sm:p-10 rounded-3xl bg-gradient-to-br from-jm-card to-jm-bg border border-jm-cyan/30 grid grid-cols-1 md:grid-cols-12 items-center gap-8">
+                    <!-- Foto do Painel de LED (pasta foto/foto 1) -->
+                    <div class="md:col-span-5 flex justify-center">
+                        <div class="w-full max-w-[280px] rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-jm-bg aspect-[9/16]">
+                            <img src="foto/foto 1.jpg"
+                                 alt="Painel de LED da Acendaled no Centro de Capivari de Baixo, anexo ao Bar do PG"
+                                 class="w-full h-full object-cover"
+                                 onerror="if(!this.dataset.triedJpeg){this.dataset.triedJpeg='1';this.src='foto/foto 1.jpeg';}else if(!this.dataset.triedPng){this.dataset.triedPng='1';this.src='foto/foto 1.png';}else{this.onerror=null;this.src='https://placehold.co/720x1280/161410/f59e0b?text=Foto+do+Painel+de+LED';}">
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-7 space-y-4">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-jm-cyan/15 text-jm-cyan text-xs font-bold uppercase tracking-widest">
+                            Ponto de Alto Fluxo
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+                            Centro de Capivari de Baixo/SC
+                        </h2>
+                        <p class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                            Nosso painel de LED está instalado <strong class="text-white">anexo ao Bar do PG</strong>, um dos pontos mais movimentados da cidade — com mais de <strong class="text-jm-cyan">200 exibições por dia</strong> para milhares de pessoas.
+                        </p>
+                        <div class="pt-2">
+                            <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20meu%20espa%C3%A7o%20no%20Painel%20de%20LED%20da%20Acendaled%20em%20Capivari%20de%20Baixo."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-block px-6 py-3.5 rounded-xl bg-jm-cyan text-jm-bg font-bold text-sm text-center hover:brightness-110 transition-all shadow-lg shadow-jm-cyan/20">
+                                Reservar Meu Espaço
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PLANOS MENSAIS (Baseados no PDF Planos 4.0) -->
+        <section id="planos" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-jm-cyan text-xs font-bold uppercase tracking-widest">Tabela de Investimento</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Escolha o plano ideal para sua marca</h2>
+                    <p class="text-gray-400">Todos os planos incluem veiculação mensal contínua no nosso painel de LED.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+                    <!-- PLANO BÁSICO -->
+                    <div class="card-plan flex flex-col p-7 rounded-3xl bg-jm-card border border-white/10 hover:border-jm-cyan/50">
+                        <div class="mb-6">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gray-400">Plano</span>
+                            <h3 class="text-2xl font-extrabold text-white mt-1">Básico</h3>
+                            <p class="text-sm text-gray-400 mt-1">Com bom tempo de tela</p>
+                        </div>
+
+                        <div class="mb-6 pb-6 border-b border-white/10">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-lg font-bold text-gray-300">R$</span>
+                                <span class="text-4xl font-black text-white">200</span>
+                                <span class="text-sm text-gray-400">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-1">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span><strong class="text-white">10 seg</strong> de exibição por inserção</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Veiculação diária em loop</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Ideal para começar a divulgar</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20B%C3%A1sico%20(10%20seg%20-%20R%24%20200%2Fm%C3%AAs)%20do%20Painel%20de%20LED."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3.5 rounded-xl bg-white/10 hover:bg-jm-cyan hover:text-jm-bg text-white font-bold text-sm text-center transition-all">
+                            Contratar Básico
+                        </a>
+                    </div>
+
+                    <!-- PLANO PADRÃO -->
+                    <div class="card-plan flex flex-col p-7 rounded-3xl bg-jm-card border border-white/10 hover:border-jm-cyan/50">
+                        <div class="mb-6">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gray-400">Plano</span>
+                            <h3 class="text-2xl font-extrabold text-white mt-1">Padrão</h3>
+                            <p class="text-sm text-gray-400 mt-1">Com ótimo tempo de tela</p>
+                        </div>
+
+                        <div class="mb-6 pb-6 border-b border-white/10">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-lg font-bold text-gray-300">R$</span>
+                                <span class="text-4xl font-black text-white">250</span>
+                                <span class="text-sm text-gray-400">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-1">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span><strong class="text-white">12 seg</strong> de exibição por inserção</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Veiculação diária em loop</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Mais tempo para passar sua mensagem</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Padr%C3%A3o%20(12%20seg%20-%20R%24%20250%2Fm%C3%AAs)%20do%20Painel%20de%20LED."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3.5 rounded-xl bg-white/10 hover:bg-jm-cyan hover:text-jm-bg text-white font-bold text-sm text-center transition-all">
+                            Contratar Padrão
+                        </a>
+                    </div>
+
+                    <!-- PLANO PREMIUM (DESTAQUE) -->
+                    <div class="card-plan relative flex flex-col p-7 rounded-3xl bg-gradient-to-b from-jm-teal/25 to-jm-card border-2 border-jm-cyan shadow-xl shadow-jm-cyan/10">
+                        <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-jm-cyan text-jm-bg text-xs font-extrabold uppercase tracking-wider whitespace-nowrap">
+                            Mais Escolhido
+                        </span>
+
+                        <div class="mb-6">
+                            <span class="text-xs font-bold uppercase tracking-wider text-jm-cyan">Plano</span>
+                            <h3 class="text-2xl font-extrabold text-white mt-1">Premium</h3>
+                            <p class="text-sm text-gray-300 mt-1">Com excelente tempo de tela</p>
+                        </div>
+
+                        <div class="mb-6 pb-6 border-b border-white/15">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-lg font-bold text-jm-cyan">R$</span>
+                                <span class="text-4xl font-black text-white">300</span>
+                                <span class="text-sm text-gray-300">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-200 mb-8 flex-1">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan text-jm-bg flex items-center justify-center text-xs font-bold">✓</span>
+                                <span><strong class="text-white">15 seg</strong> de exibição por inserção</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan text-jm-bg flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Veiculação diária em loop</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan text-jm-bg flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Excelente custo-benefício</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Premium%20(15%20seg%20-%20R%24%20300%2Fm%C3%AAs)%20do%20Painel%20de%20LED."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3.5 rounded-xl bg-jm-cyan hover:brightness-110 text-jm-bg font-bold text-sm text-center transition-all shadow-lg shadow-jm-cyan/25">
+                            Contratar Premium
+                        </a>
+                    </div>
+
+                    <!-- PLANO BUSINESS -->
+                    <div class="card-plan flex flex-col p-7 rounded-3xl bg-jm-card border border-white/10 hover:border-jm-cyan/50">
+                        <div class="mb-6">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gray-400">Plano</span>
+                            <h3 class="text-2xl font-extrabold text-white mt-1">Business</h3>
+                            <p class="text-sm text-gray-400 mt-1">Com máximo tempo de tela</p>
+                        </div>
+
+                        <div class="mb-6 pb-6 border-b border-white/10">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-lg font-bold text-gray-300">R$</span>
+                                <span class="text-4xl font-black text-white">500</span>
+                                <span class="text-sm text-gray-400">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-1">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span><strong class="text-white">20 seg</strong> de exibição por inserção</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Veiculação diária em loop</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-jm-cyan/15 text-jm-cyan flex items-center justify-center text-xs font-bold">✓</span>
+                                <span>Máximo impacto para sua campanha</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/5548996738794?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Business%20(20%20seg%20-%20R%24%20500%2Fm%C3%AAs)%20do%20Painel%20de%20LED."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3.5 rounded-xl bg-white/10 hover:bg-jm-cyan hover:text-jm-bg text-white font-bold text-sm text-center transition-all">
+                            Contratar Business
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. COMO FUNCIONA -->
+        <section id="como-funciona" class="py-20 bg-jm-card/40 border-t border-white/5">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-jm-cyan text-xs font-bold uppercase tracking-widest">Simples e Rápido</span>
+                    <h2 class="text-3xl font-extrabold mt-2">Como anunciar em 3 passos</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <span class="inline-flex w-10 h-10 rounded-full bg-jm-cyan/15 text-jm-cyan font-black items-center justify-center mb-4">1</span>
+                        <h3 class="text-lg font-bold mb-2">Escolha seu plano</h3>
+                        <p class="text-sm text-gray-400">Selecione o tempo de tela (10s, 12s, 15s ou 20s) que melhor atende ao seu objetivo.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <span class="inline-flex w-10 h-10 rounded-full bg-jm-cyan/15 text-jm-cyan font-black items-center justify-center mb-4">2</span>
+                        <h3 class="text-lg font-bold mb-2">Envie sua arte ou vídeo</h3>
+                        <p class="text-sm text-gray-400">Nos mande o arquivo pronto pelo WhatsApp na proporção do painel.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-jm-card border border-white/10">
+                        <span class="inline-flex w-10 h-10 rounded-full bg-jm-cyan/15 text-jm-cyan font-black items-center justify-center mb-4">3</span>
+                        <h3 class="text-lg font-bold mb-2">Sua marca no ar</h3>
+                        <p class="text-sm text-gray-400">Ativamos sua campanha rapidamente com exibição contínua todos os dias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="py-10 border-t border-white/10 text-center text-sm text-gray-400">
+        <div class="flex items-center justify-center gap-2.5 mb-3">
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#161410" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+                <rect x="8" y="8" width="6" height="6" rx="1.5" fill="#fb923c" fill-opacity="0.45"/>
+                <rect x="17" y="8" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                <rect x="26" y="8" width="6" height="6" rx="1.5" fill="#fb923c" fill-opacity="0.45"/>
+                <rect x="8" y="17" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                <rect x="17" y="17" width="6" height="6" rx="1.5" fill="#fef08a"/>
+                <rect x="26" y="17" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                <rect x="8" y="26" width="6" height="6" rx="1.5" fill="#ea580c" fill-opacity="0.7"/>
+                <rect x="17" y="26" width="6" height="6" rx="1.5" fill="#f59e0b"/>
+                <rect x="26" y="26" width="6" height="6" rx="1.5" fill="#ea580c" fill-opacity="0.7"/>
+            </svg>
+            <span class="text-white font-bold text-base">Acenda<span class="text-jm-cyan">led</span></span>
+        </div>
+        <p class="mb-2 text-white font-semibold">Painel de LED &amp; Mídia Exterior</p>
+        <p>Centro • Capivari de Baixo - SC &bull; WhatsApp: (48) 99673-8794</p>
+    </footer>
+
+</body>
+</html>
